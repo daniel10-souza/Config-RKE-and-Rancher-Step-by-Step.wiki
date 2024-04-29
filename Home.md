@@ -1,15 +1,19 @@
-Criação do cluster Kubernetes via RKE
+**# ## Criação do cluster Kubernetes via RKE**
+
 https://github.com/felipeagger/rke-cluster-rancher/blob/main/basics.sh
-Pontos de observação:
+
+**Pontos de observação:**
 No caso do Centos/RKE não pode usar ip , tem que usar o hostname no arquivo de configuração do cluster
 Tem que ser criado um usuário rke para todos
 tem que ser criado a chave e copiado
 
 
+```
 useradd rke
-passwd rke: e1}jl9GnwF/m1v
-Foi criado a senha para o usuário RKE: e1}jl9GnwF/m1v
- Na máquina onde está o RKE tem que fazer a copia da chave para os outros servidores, após a configuração do sshd_conf
+passwd rke: Senha forte
+```
+##Cópia da chave ssh para todos os hosts##
+Na máquina onde está o RKE tem que fazer a copia da chave para os outros servidores, após a configuração do sshd_conf
 ssh-copy-id [rke@34.125.127.87](mailto:rke@34.125.127.87)
 No arquivo sudoers precisa colocar o rke para dar o restart no serviço do docker
 ```
