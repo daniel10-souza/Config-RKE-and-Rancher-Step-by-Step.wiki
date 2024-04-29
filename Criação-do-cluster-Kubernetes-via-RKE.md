@@ -1,11 +1,6 @@
-**# ## Criação do cluster Kubernetes via RKE**
-
-https://github.com/felipeagger/rke-cluster-rancher/blob/main/basics.sh
-
 **Pontos de observação:**
 No caso do Centos/RKE não pode usar ip , tem que usar o hostname no arquivo de configuração do cluster
-Tem que ser criado um usuário rke para todos
-tem que ser criado a chave e copiado
+Tem que ser criado um usuário rke para todos tem que ser criado a chave e copiado
 
 
 ```
